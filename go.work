@@ -3,4 +3,5 @@ go 1.25.1
 use (
 	./module_1
 	./module_2
+	./module_3
 )
